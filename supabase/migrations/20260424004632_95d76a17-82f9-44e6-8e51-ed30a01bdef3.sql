@@ -1,0 +1,1 @@
+ALTER TABLE public.disciplinas ADD COLUMN IF NOT EXISTS inibir_ciclo boolean NOT NULL DEFAULT false;
